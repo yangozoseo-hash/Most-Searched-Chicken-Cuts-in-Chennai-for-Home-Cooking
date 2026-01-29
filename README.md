@@ -1,0 +1,2 @@
+# Most-Searched-Chicken-Cuts-in-Chennai-for-Home-Cooking
+In Chennai, home cooks often search for specific chicken cuts that suit their favorite everyday recipes. Boneless chicken tops the list for its convenience and versatility in dishes like stir fries, gravies, and fried rice. Curry cut chicken is equally popular, especially for traditional South Indian curries and biryanis. Chicken breast is prefe
